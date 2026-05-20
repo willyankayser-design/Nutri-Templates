@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>30 Templates Virais para Nutricionistas | R$29,90</title>
+<meta name="description" content="30 templates validados e prontos para postar. Conteúdo educativo, fácil de editar, com alto potencial viral. Por apenas R$29,90.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --verde: #1a6b45;
+    --verde-light: #2d9265;
+    --verde-xlight: #e8f5ee;
+    --verde-hover: #145536;
+    --amarelo: #f5c842;
+    --amarelo-dark: #d4a820;
+    --creme: #faf7f2;
+    --creme-dark: #f0ebe0;
+    --texto: #1c1c1c;
+    --texto-muted: #5a5a5a;
+    --branco: #ffffff;
+    --sombra: 0 4px 32px rgba(0,0,0,0.10);
+    --radius: 16px;
+    --radius-sm: 8px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--creme);
+    color: var(--texto);
+    line-height: 1.6;
+  }
+
+  /* ── BARRA TOPO ── */
+  .topbar {
+    background: var(--verde);
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+  }
+  .topbar span { color: var(--amarelo); font-weight: 700; }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(160deg, #0f4a2e 0%, #1a6b45 55%, #2d9265 100%);
+    color: white;
+    padding: 80px 24px 90px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 400px; height: 400px;
+    background: rgba(245,200,66,0.07);
+    border-radius: 50%;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: -60px;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(245,200,66,0.18);
+    border: 1px solid rgba(245,200,66,0.5);
+    color: var(--amarelo);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 100px;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 6vw, 58px);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    max-width: 780px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero h1 em {
+    font-style: normal;
+    color: var(--amarelo);
+  }
+
+  .hero-sub {
+    font-size: clamp(16px, 2.5vw, 20px);
+    font-weight: 300;
+    color: rgba(255,255,255,0.88);
+    max-width: 560px;
+    margin: 0 auto 40px;
+  }
+
+  .hero-price-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: var(--radius);
+    padding: 20px 36px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-price-old {
+    font-size: 18px;
+    color: rgba(255,255,255,0.5);
+    text-decoration: line-through;
+  }
+
+  .hero-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--amarelo);
+    line-height: 1;
+  }
+
+  .hero-price sup {
+    font-size: 24px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+  }
+
+  .hero-price-label {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    text-align: left;
+  }
+
+  .btn-cta {
+    display: inline-block;
+    background: var(--amarelo);
+    color: #1a1a1a;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 18px 48px;
+    border-radius: 100px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 6px 24px rgba(245,200,66,0.4);
+  }
+
+  .btn-cta:hover {
+    background: var(--amarelo-dark);
+    transform: translateY(-2px);
+  }
+
+  .hero-trust {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+  }
+
+  .hero-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+  }
+
+  .hero-trust-item svg { flex-shrink: 0; }
+
+  /* ── SEÇÕES GERAIS ── */
+  section { padding: 72px 24px; }
+
+  .container { max-width: 900px; margin: 0 auto; }
+
+  .section-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--verde);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .section-sub {
+    font-size: 17px;
+    color: var(--texto-muted);
+    max-width: 580px;
+    margin-bottom: 48px;
+  }
+
+  /* ── DOR/PROBLEMA ── */
+  .problema { background: white; }
+
+  .problema-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+
+  .problema-card {
+    background: #fff7f7;
+    border: 1px solid #f5d0d0;
+    border-radius: var(--radius);
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .problema-icon {
+    width: 40px; height: 40px;
+    border-radius: var(--radius-sm);
+    background: #fde8e8;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+  }
+
+  .problema-card p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--texto);
+    font-weight: 400;
+  }
+
+  .problema-card strong { font-weight: 600; }
+
+  /* ── SOLUÇÃO ── */
+  .solucao { background: var(--creme); }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+  }
+
+  .feature-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    border: 1px solid var(--creme-dark);
+    transition: box-shadow 0.2s;
+  }
+
+  .feature-card:hover { box-shadow: var(--sombra); }
+
+  .feature-icon {
+    width: 48px; height: 48px;
+    background: var(--verde-xlight);
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px;
+    font-size: 22px;
+  }
+
+  .feature-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+    color: var(--texto-muted);
+    line-height: 1.55;
+  }
+
+  /* ── O QUE VOCÊ RECEBE ── */
+  .conteudo { background: white; }
+
+  .conteudo-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .conteudo-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    background: var(--verde-xlight);
+    border-radius: var(--radius-sm);
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .check {
+    width: 22px; height: 22px;
+    background: var(--verde);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .check svg { width: 12px; height: 12px; stroke: white; stroke-width: 2.5; fill: none; }
+
+  /* ── PROVA SOCIAL ── */
+  .prova { background: var(--creme); }
+
+  .depo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .depo-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    border: 1px solid var(--creme-dark);
+  }
+
+  .depo-stars { color: var(--amarelo-dark); font-size: 18px; margin-bottom: 12px; }
+
+  .depo-text {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--texto);
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .depo-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .depo-avatar {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .depo-author-info p { font-size: 14px; font-weight: 600; }
+  .depo-author-info span { font-size: 12px; color: var(--texto-muted); }
+
+  /* ── PARA QUEM ── */
+  .paraquem { background: var(--verde); color: white; }
+  .paraquem .section-label { color: var(--amarelo); }
+  .paraquem .section-title { color: white; }
+  .paraquem .section-sub { color: rgba(255,255,255,0.75); }
+
+  .paraquem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+
+  .paraquem-item {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: var(--radius);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .paraquem-item-icon {
+    font-size: 26px;
+    flex-shrink: 0;
+  }
+
+  /* ── OFERTA ── */
+  .oferta { background: white; }
+
+  .oferta-box {
+    background: linear-gradient(135deg, #0f4a2e, #1a6b45);
+    border-radius: 24px;
+    padding: 56px 40px;
+    text-align: center;
+    color: white;
+    max-width: 660px;
+    margin: 0 auto;
+  }
+
+  .oferta-box .section-label { color: var(--amarelo); }
+
+  .oferta-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 900;
+    margin-bottom: 12px;
+  }
+
+  .oferta-box p {
+    color: rgba(255,255,255,0.8);
+    font-size: 16px;
+    margin-bottom: 36px;
+  }
+
+  .oferta-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+  }
+
+  .oferta-old {
+    font-size: 20px;
+    color: rgba(255,255,255,0.45);
+    text-decoration: line-through;
+  }
+
+  .oferta-new {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 900;
+    color: var(--amarelo);
+    line-height: 1;
+  }
+
+  .oferta-new sup { font-size: 28px; font-family: 'DM Sans', sans-serif; font-weight: 700; }
+
+  .oferta-unico { font-size: 14px; color: rgba(255,255,255,0.6); }
+
+  .oferta-garantias {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+  }
+
+  .garantia-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.75);
+  }
+
+  /* ── GARANTIA ── */
+  .garantia-section { background: var(--creme); }
+
+  .garantia-card {
+    background: white;
+    border-radius: 24px;
+    padding: 48px 40px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    max-width: 760px;
+    margin: 0 auto;
+    border: 1px solid var(--creme-dark);
+    flex-wrap: wrap;
+  }
+
+  .garantia-badge {
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: var(--verde);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .garantia-badge .dias {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1;
+  }
+
+  .garantia-badge .label { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; opacity: 0.8; }
+
+  .garantia-text h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .garantia-text p { font-size: 15px; color: var(--texto-muted); line-height: 1.65; }
+
+  /* ── FAQ ── */
+  .faq-section { background: white; }
+
+  .faq-list { max-width: 660px; }
+
+  .faq-item {
+    border-bottom: 1px solid var(--creme-dark);
+    padding: 20px 0;
+  }
+
+  .faq-question {
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .faq-toggle {
+    width: 28px; height: 28px;
+    background: var(--verde-xlight);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 18px;
+    color: var(--verde);
+    transition: transform 0.2s;
+  }
+
+  .faq-item.open .faq-toggle { transform: rotate(45deg); }
+
+  .faq-answer {
+    font-size: 15px;
+    color: var(--texto-muted);
+    line-height: 1.65;
+    margin-top: 12px;
+    display: none;
+  }
+
+  .faq-item.open .faq-answer { display: block; }
+
+  /* ── FOOTER CTA ── */
+  .footer-cta {
+    background: var(--amarelo);
+    padding: 56px 24px;
+    text-align: center;
+  }
+
+  .footer-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 900;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+  }
+
+  .footer-cta p { font-size: 16px; color: #3a3a2a; margin-bottom: 32px; }
+
+  .btn-cta-dark {
+    display: inline-block;
+    background: var(--verde);
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 18px 48px;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 6px 24px rgba(26,107,69,0.35);
+  }
+
+  .btn-cta-dark:hover { background: var(--verde-hover); transform: translateY(-2px); }
+
+  footer {
+    background: #111;
+    color: rgba(255,255,255,0.45);
+    text-align: center;
+    font-size: 12px;
+    padding: 20px;
+  }
+
+  /* ── STICKY MOBILE CTA ── */
+  .sticky-cta {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: white;
+    padding: 12px 20px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    z-index: 100;
+    display: none;
+  }
+
+  .sticky-price { font-size: 22px; font-weight: 800; color: var(--verde); }
+  .sticky-price span { font-size: 13px; color: var(--texto-muted); font-weight: 400; display: block; }
+
+  @media (max-width: 640px) {
+    .sticky-cta { display: flex; }
+    .oferta-box { padding: 36px 20px; }
+    .garantia-card { padding: 32px 24px; }
+  }
+
+  @media (max-width: 480px) {
+    .hero { padding: 60px 20px 72px; }
+    .hero-price-box { padding: 16px 24px; }
+    .btn-cta { padding: 16px 36px; font-size: 16px; }
+    section { padding: 56px 20px; }
+  }
+
+  /* urgencia pulse */
+  @keyframes pulseBtn {
+    0%, 100% { box-shadow: 0 6px 24px rgba(245,200,66,0.4); }
+    50% { box-shadow: 0 6px 36px rgba(245,200,66,0.7); }
+  }
+  .btn-cta { animation: pulseBtn 2.4s ease-in-out infinite; }
+</style>
+</head>
+<body>
+
+<!-- BARRA TOPO -->
+<div class="topbar">
+  🔥 Oferta de lançamento: <span>30 templates por apenas R$29,90</span> — Acesso imediato
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">Para nutricionistas</div>
+    <h1>Poste conteúdo <em>profissional</em> toda semana sem perder horas criando do zero</h1>
+    <p class="hero-sub">30 templates educativos, validados e prontos para editar — feitos para nutricionistas que querem crescer no digital com autoridade.</p>
+
+    <div class="hero-price-box">
+      <div class="hero-price-old">De R$97</div>
+      <div>
+        <div class="hero-price"><sup>R$</sup>29<span style="font-size:28px">,90</span></div>
+        <div class="hero-price-label">pagamento único · acesso imediato</div>
+      </div>
+    </div>
+
+    <br>
+    <a href="#oferta" class="btn-cta">🎯 Quero os 30 templates agora</a>
+
+    <div class="hero-trust">
+      <div class="hero-trust-item">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        Editável no Canva
+      </div>
+      <div class="hero-trust-item">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        Pronto para postar
+      </div>
+      <div class="hero-trust-item">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        7 dias de garantia
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="problema">
+  <div class="container">
+    <div class="section-label">O problema que você conhece bem</div>
+    <h2 class="section-title">Criar conteúdo do zero toma tempo que você não tem</h2>
+    <p class="section-sub">Você é nutricionista, não designer. Mas o Instagram exige presença constante.</p>
+
+    <div class="problema-grid">
+      <div class="problema-card">
+        <div class="problema-icon">⏰</div>
+        <p><strong>Horas perdidas por semana</strong> tentando criar um post que fique bom e profissional ao mesmo tempo.</p>
+      </div>
+      <div class="problema-card">
+        <div class="problema-icon">😰</div>
+        <p><strong>Insegurança sobre o que postar:</strong> medo de errar a comunicação ou passar imagem amadora.</p>
+      </div>
+      <div class="problema-card">
+        <div class="problema-icon">📉</div>
+        <p><strong>Perfil parado</strong> porque não consegue manter consistência — e aí o algoritmo te pune.</p>
+      </div>
+      <div class="problema-card">
+        <div class="problema-icon">💸</div>
+        <p><strong>Pagar caro por design</strong> ou ferramentas complexas só para ter um feed minimamente organizado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÃO -->
+<section class="solucao">
+  <div class="container">
+    <div class="section-label">A solução</div>
+    <h2 class="section-title">30 templates criados especificamente para nutricionistas</h2>
+    <p class="section-sub">Você edita, personaliza com seu nome e posta. Em menos de 5 minutos.</p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">✅</div>
+        <h3>Validados e testados</h3>
+        <p>Layouts que já performaram bem — foco em engajamento e compartilhamento.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📚</div>
+        <h3>Conteúdo educativo</h3>
+        <p>Seu público aprende e te enxerga como referência — gerando autoridade genuína.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✏️</div>
+        <h3>Fácil edição no Canva</h3>
+        <p>Sem precisar saber design. Mude cor, texto e foto em minutos.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚀</div>
+        <h3>Alto potencial viral</h3>
+        <p>Formatos pensados para salvar, compartilhar e atrair novos seguidores organicamente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ RECEBE -->
+<section class="conteudo">
+  <div class="container">
+    <div class="section-label">O que está incluso</div>
+    <h2 class="section-title">30 templates prontos para postar</h2>
+    <p class="section-sub">Conteúdo variado para manter seu feed consistente e com autoridade.</p>
+
+    <div class="conteudo-list">
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Carrosséis educativos sobre nutrição</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Posts de desmistificação de mitos</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Infográficos sobre alimentos</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Templates de dicas rápidas</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Conteúdo de saúde hormonal e intestinal</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Posts de perda de peso e emagrecimento</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Templates de comparação de alimentos</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Posts de rotina alimentar saudável</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Conteúdo sobre suplementação</div>
+      <div class="conteudo-item"><div class="check"><svg viewBox="0 0 12 10"><polyline points="1 5 4 8 11 1"/></svg></div> Templates de depoimento / prova social</div>
+    </div>
+
+    <div style="background: var(--verde-xlight); border-radius: var(--radius); padding: 24px 28px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span style="font-size: 32px;">🎁</span>
+      <div>
+        <strong style="font-size: 16px; display: block; margin-bottom: 4px;">Bônus: Guia de legendas prontas</strong>
+        <span style="font-size: 14px; color: var(--texto-muted);">Textos de legenda para cada template — só copiar, adaptar e postar.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section class="prova">
+  <div class="container">
+    <div class="section-label">Quem já usou</div>
+    <h2 class="section-title">Nutricionistas que pararam de improvisar</h2>
+    <p class="section-sub">Veja o que quem já tem os templates está dizendo.</p>
+
+    <div class="depo-grid">
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-text">"Meu perfil estava travado há meses. Com os templates consegui postar 4x na semana sem estresse. Em 3 semanas o engajamento dobrou."</p>
+        <div class="depo-author">
+          <div class="depo-avatar" style="background: #2d9265;">AM</div>
+          <div class="depo-author-info">
+            <p>Ana Martins, CRN</p>
+            <span>Nutricionista clínica • SP</span>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-text">"Sempre odiei criar post. Agora edito em 5 minutos e fica muito mais bonito do que quando eu tentava fazer sozinha. Valeu muito além dos R$29,90."</p>
+        <div class="depo-author">
+          <div class="depo-avatar" style="background: #1a6b45;">CS</div>
+          <div class="depo-author-info">
+            <p>Carla Souza, CRN</p>
+            <span>Nutricionista esportiva • RJ</span>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-text">"Os templates educativos são excelentes. Meus pacientes começaram a salvar e compartilhar — isso gerou novos pacientes de forma orgânica."</p>
+        <div class="depo-author">
+          <div class="depo-avatar" style="background: #0f4a2e;">PL</div>
+          <div class="depo-author-info">
+            <p>Patricia Lima, CRN</p>
+            <span>Nutricionista funcional • MG</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="paraquem">
+  <div class="container">
+    <div class="section-label">Para quem é?</div>
+    <h2 class="section-title">Esse kit é pra você se...</h2>
+    <p class="section-sub" style="margin-bottom: 36px;">Você não precisa ter experiência em design ou marketing digital.</p>
+
+    <div class="paraquem-grid">
+      <div class="paraquem-item">
+        <div class="paraquem-item-icon">🆕</div>
+        <span>Está começando no Instagram e quer um perfil profissional desde o início</span>
+      </div>
+      <div class="paraquem-item">
+        <div class="paraquem-item-icon">⏱️</div>
+        <span>Não tem tempo de criar conteúdo do zero toda semana</span>
+      </div>
+      <div class="paraquem-item">
+        <div class="paraquem-item-icon">📲</div>
+        <span>Quer crescer no digital sem depender de agência ou designer</span>
+      </div>
+      <div class="paraquem-item">
+        <div class="paraquem-item-icon">🎯</div>
+        <span>Busca posicionamento como referência e autoridade em nutrição</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="container">
+    <div class="oferta-box">
+      <div class="section-label" style="color: var(--amarelo);">Oferta de lançamento</div>
+      <h2>30 Templates Virais para Nutricionistas</h2>
+      <p>Acesso imediato ao Canva. Edite e publique hoje mesmo.</p>
+
+      <div class="oferta-price-row">
+        <div>
+          <div class="oferta-old">De R$97,00</div>
+          <div class="oferta-new"><sup>R$</sup>29<span style="font-size:28px; font-family:'DM Sans'">,90</span></div>
+          <div class="oferta-unico">pagamento único — sem mensalidade</div>
+        </div>
+      </div>
+
+      <a href="#" class="btn-cta" style="font-size: 20px; padding: 20px 56px;">
+        ✅ Quero os 30 templates agora
+      </a>
+
+      <div class="oferta-garantias">
+        <div class="garantia-item">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Pagamento 100% seguro
+        </div>
+        <div class="garantia-item">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          7 dias de garantia
+        </div>
+        <div class="garantia-item">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          Acesso imediato
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia-section">
+  <div class="container">
+    <div class="garantia-card">
+      <div class="garantia-badge">
+        <div class="dias">7</div>
+        <div class="label">dias de<br>garantia</div>
+      </div>
+      <div class="garantia-text">
+        <h3>Risco zero pra você</h3>
+        <p>Se em até 7 dias você achar que os templates não valem o investimento, basta entrar em contato e devolvemos 100% do seu dinheiro. Sem burocracia, sem perguntas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-label">Dúvidas frequentes</div>
+    <h2 class="section-title">Perguntas e respostas</h2>
+    <br>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question">
+          Preciso saber design para usar?
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">Não. Os templates são feitos no Canva, uma ferramenta gratuita e super simples. Você só substitui o texto e muda a cor se quiser. Nada de habilidade técnica.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          Como recebo os templates?
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">Imediatamente após a confirmação do pagamento, você recebe um e-mail com o link de acesso ao Canva. É só clicar, fazer uma cópia e já começar a editar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          Posso usar para mais de um perfil ou cliente?
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">A licença é pessoal — para uso no seu próprio perfil. Se quiser usar para clientes, entre em contato para verificarmos a licença mais adequada.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          Os templates funcionam para Reels também?
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">Os templates são no formato feed/carrossel, otimizados para posts e carrosséis do Instagram. São ideais para educação e autoridade — formato que mais gera salvamentos e compartilhamentos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          O pagamento é seguro?
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">Sim. O pagamento é processado por uma plataforma certificada com criptografia SSL. Você pode pagar com cartão ou PIX com total segurança.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<div class="footer-cta">
+  <h2>Comece a postar hoje com conteúdo profissional</h2>
+  <p>30 templates por R$29,90. Acesso imediato. Sem mensalidade.</p>
+  <a href="#oferta" class="btn-cta-dark">🎯 Quero meus templates agora</a>
+</div>
+
+<footer>
+  <p>© 2025 · Todos os direitos reservados · Produto digital — sem entrega física</p>
+</footer>
+
+<!-- STICKY CTA MOBILE -->
+<div class="sticky-cta">
+  <div>
+    <div class="sticky-price">R$29,90</div>
+    <span>30 templates · acesso imediato</span>
+  </div>
+  <a href="#oferta" class="btn-cta" style="font-size: 14px; padding: 12px 24px; white-space: nowrap;">Comprar agora</a>
+</div>
+
+<script>
+  document.querySelectorAll('.faq-question').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>
